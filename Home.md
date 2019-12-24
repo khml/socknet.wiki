@@ -1,5 +1,3 @@
-# Welcome to the SockNet wiki!
-
 SockNet is simple and tiny socket wrapper for C++
 
 # Programing with SockNet
